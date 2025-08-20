@@ -10,7 +10,7 @@ repos:
     rev: 25.1.0
     hooks:
       - id: black
-        language_version: python3.10
+        language_version: python3.12
         # Line length configured in pyproject.toml
 
   # Python import sorting
@@ -29,7 +29,7 @@ repos:
 
   # YAML formatting
   - repo: https://github.com/pre-commit/pre-commit-hooks
-    rev: v5.0.0
+    rev: v6.0.0
     hooks:
       - id: trailing-whitespace
       - id: end-of-file-fixer
@@ -61,7 +61,7 @@ repos:
 
   # Shell script linting
   - repo: https://github.com/shellcheck-py/shellcheck-py
-    rev: v0.10.0.1
+    rev: v0.11.0.1
     hooks:
       - id: shellcheck
         types: [shell]
@@ -107,5 +107,5 @@ repos:
         language: system
         files: '\.md$'
         pass_filenames: false
-        stages: [commit]
+        stages: [pre-commit]
   #       args: [--fix]
