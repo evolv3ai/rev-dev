@@ -47,9 +47,9 @@ dev = [
 ]
 
 [project.urls]
-"Homepage" = "https://github.com/AndrewAltimit/template-repo"
-"Bug Reports" = "https://github.com/AndrewAltimit/template-repo/issues"
-"Source" = "https://github.com/AndrewAltimit/template-repo"
+"Homepage" = "https://github.com/evolv3ai/rev-dev"
+"Bug Reports" = "https://github.com/evolv3ai/rev-dev/issues"
+"Source" = "https://github.com/evolv3ai/rev-dev"
 
 [project.scripts]
 github-ai-agents = "github_ai_agents.cli:main"
